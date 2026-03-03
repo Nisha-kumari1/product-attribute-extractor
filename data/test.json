@@ -1,0 +1,45 @@
+[  {
+    "description": "Stretch jersey sheath dress with ruched waist and side slit in emerald",
+    "category": "formal dress",
+    "silhouette": "sheath",
+    "fabric": "jersey",
+    "neckline": null,
+    "sleeve": null,
+    "length": null,
+    "embellishment": "ruched",
+    "color": ["emerald"]
+  },
+  {
+    "description": "Strapless sweetheart neckline glitter gown with layered skirt in gold",
+    "category": "prom gown",
+    "silhouette": null,
+    "fabric": null,
+    "neckline": "sweetheart",
+    "sleeve": "strapless",
+    "length": null,
+    "embellishment": "layered skirt",
+    "color": ["gold"]
+  },
+  {
+    "description": "One shoulder chiffon dress with high slit and empire waist in dusty blue",
+    "category": "bridesmaid dress",
+    "silhouette": "empire waist",
+    "fabric": "chiffon",
+    "neckline": "one shoulder",
+    "sleeve": null,
+    "length": null,
+    "embellishment": null,
+    "color": ["dusty blue"]
+  },
+  {
+    "description": "Velvet winter formal dress with square neckline and puff sleeves in red",
+    "category": "formal dress",
+    "silhouette": null,
+    "fabric": "velvet",
+    "neckline": "square neckline",
+    "sleeve": "puff sleeves",
+    "length": null,
+    "embellishment": null,
+    "color": ["red"]
+  }
+]
